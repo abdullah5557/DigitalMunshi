@@ -1,0 +1,1 @@
+DigitalMunshi Training Config: Legal-BERT, 3 epochs, batch_size=16

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+node_modules/
+mlruns/
+mlflow.db
+models/
+faiss_index/
+uploads/
+.DS_Store
+*.log
